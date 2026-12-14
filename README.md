@@ -197,3 +197,13 @@ void client() {
     close(fifo_fd);
 }
 ```
+
+
+
+
+## OUTPUT
+<img width="645" height="355" alt="image" src="https://github.com/user-attachments/assets/731c2424-f404-4e34-8e16-b1c6fd516d19" />
+
+
+# RESULT:
+The program is executed successfully.
